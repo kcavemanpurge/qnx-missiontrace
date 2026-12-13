@@ -1,0 +1,39 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>QNX MissionTrace</title>
+<style>body{margin:0;background:#090d13;color:#edf1ef;font:14px/1.55 system-ui,sans-serif}.wrap{max-width:900px;margin:auto;padding:32px}h1{font-size:42px}.score{font:700 64px system-ui;color:#c8efad}.status{color:#9aa5aa}table{width:100%;border-collapse:collapse}td{padding:14px;border-top:1px solid #26313d;vertical-align:top}code{color:#c8efad}.severity{padding:4px 7px;border:1px solid #26313d;text-transform:uppercase;font-size:10px}.error{color:#ff9b8f}.warning{color:#ffd38a}.info{color:#9fd2e2}@media(max-width:700px){.wrap{padding:20px}td{display:block}}</style>
+</head><body><main class="wrap"><h1>QNX MissionTrace</h1><div class="score">80<small>/100</small></div><p class="status">REVIEW · QNX 8.0 · 2 files analyzed</p><table>
+    <tr>
+      <td><span class="severity info">info</span></td>
+      <td><strong>QNX-BUILD-001</strong><br>QNX 8.0 build evidence</td>
+      <td><code>Makefile</code><br>Include a QNX 8.0 toolchain, target variable, or QNX cross-build file.</td>
+    </tr>
+    <tr>
+      <td><span class="severity warning">warning</span></td>
+      <td><strong>RT-SCHED-001</strong><br>Real-time scheduler</td>
+      <td><code>mission_control.c</code><br>Define and validate SCHED_FIFO priority policy and permitted priority bounds.</td>
+    </tr>
+    <tr>
+      <td><span class="severity warning">warning</span></td>
+      <td><strong>RT-TIMER-001</strong><br>Deadline or timer primitive</td>
+      <td><code>mission_control.c</code><br>Pair deadline/timer primitives with timeout, overflow, and recovery handling.</td>
+    </tr>
+    <tr>
+      <td><span class="severity info">info</span></td>
+      <td><strong>RT-PULSE-001</strong><br>Pulse or event delivery</td>
+      <td><code>mission_control.c</code><br>Document pulse codes and lifecycle cleanup for channels and connections.</td>
+    </tr>
+    <tr>
+      <td><span class="severity warning">warning</span></td>
+      <td><strong>RT-WATCHDOG-001</strong><br>Watchdog or heartbeat</td>
+      <td><code>mission_control.c</code><br>Add watchdog reset ownership and a bounded recovery path.</td>
+    </tr>
+    <tr>
+      <td><span class="severity warning">warning</span></td>
+      <td><strong>RT-CLEANUP-001</strong><br>Resource cleanup</td>
+      <td><code>mission_control.c</code><br>Verify channel, connection, thread, and pulse cleanup on every exit path.</td>
+    </tr>
+    <tr>
+      <td><span class="severity info">info</span></td>
+      <td><strong>RT-SIG-001</strong><br>Signal or process control</td>
+      <td><code>mission_control.c</code><br>Define deterministic shutdown and process termination behavior.</td>
+    </tr></table></main></body></html>
