@@ -1,0 +1,20 @@
+{
+  "name": "qnx-missiontrace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Host-side QNX 8.0 real-time readiness analyzer",
+  "bin": {
+    "qnx-missiontrace": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "check": "node --check src/cli.js && node --check src/analyzer.js && node --test",
+    "test": "node --test",
+    "demo": "node src/cli.js scan examples --format html --out demo-report.html",
+    "demo-json": "node src/cli.js scan examples --format json"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
